@@ -1,9 +1,8 @@
-Welcome to the xeri-sk.github.io wiki!
 
 ## Kliceni
 Temp:
 GREEN: 25 - 27
-YELLOW: 21 - 29
+YELLOW: 23 - 29
 RED: 18 - 34
 
 Humi:
