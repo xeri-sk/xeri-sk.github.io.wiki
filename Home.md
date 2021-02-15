@@ -12,8 +12,8 @@ RED: 0- 50
 
 ## Rust
 Temp:
-GREEN: 25 - 27
-YELLOW: 21 - 29
+GREEN: 22 - 25
+YELLOW: 20 - 27
 RED: 18 - 34
 
 Humi:
